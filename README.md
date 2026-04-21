@@ -1,3 +1,13 @@
+
+<p align="center">
+  <img src="[https://your-image-url.com/banner.png](https://r.resimlink.com/lSzK6MAQg7.png)" width="100%" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-3.0-blue?logo=flutter" />
+  <img src="https://img.shields.io/badge/Supabase-Backend-green?logo=supabase" />
+  <img src="https://img.shields.io/badge/MVVM-Architecture-orange" />
+</p>
+
 # 📱 Supabase Notes App (Flutter + MVVM)
 
 A simple yet scalable **Notes Application** built with Flutter using **Supabase as backend** and **MVVM architecture**.
