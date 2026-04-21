@@ -1,16 +1,65 @@
-# notes_app_subabase
+# 📱 Supabase Notes App (Flutter + MVVM)
 
-A new Flutter project.
+A simple yet scalable **Notes Application** built with Flutter using **Supabase as backend** and **MVVM architecture**.
 
-## Getting Started
+This project demonstrates clean architecture, authentication flows, and real-world state management practices.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🔐 Email & Password Authentication  
+- 🔑 Google OAuth Login  
+- 📝 Create, Read & Delete Notes  
+- 👤 User-specific data isolation  
+- ☁️ Supabase backend integration  
+- ⚡ Clean MVVM architecture  
+- 🔄 Provider state management  
+- 🚪 Logout functionality  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🧠 Tech Stack
+
+- Flutter 💙  
+- Supabase ☁️  
+- Provider 📦  
+- MVVM Architecture 🏗️  
+
+---
+
+## 🔐 Authentication Flow
+
+- Supabase Authentication handles user sessions  
+- Google OAuth supported  
+- Secure session management  
+- Auto-login via persisted session  
+
+---
+
+## 🛡️ Security
+
+- Row Level Security (RLS) enabled on Supabase  
+- Users can only access their own notes  
+- Secure authentication with Supabase Auth  
+
+---
+
+## 📸 Project Purpose
+
+This project was built to practice:
+
+- Real-world Flutter architecture (MVVM)
+- Backend integration with Supabase
+- Authentication flows (Email + Google OAuth)
+- Clean code structure for scalable apps
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/your-username/notes-app.git
+cd notes-app
+flutter pub get
+flutter run
